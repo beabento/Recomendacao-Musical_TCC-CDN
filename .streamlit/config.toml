@@ -1,0 +1,13 @@
+# Visual do app: tema escuro com paleta inspirada na do Spotify
+[theme]
+base = "dark"
+primaryColor = "#1DB954"
+backgroundColor = "#121212"
+secondaryBackgroundColor = "#242424"
+textColor = "#FFFFFF"
+linkColor = "#1ED760"
+borderColor = "#3E3E3E"
+chartCategoricalColors = ["#1DB954", "#B3B3B3", "#509BF5"]
+
+[theme.sidebar]
+backgroundColor = "#000000"
